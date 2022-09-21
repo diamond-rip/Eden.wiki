@@ -5,7 +5,7 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 ## Setup
 * [Getting Started](https://github.com/RealGoodestEnglish/Eden/wiki/Getting-Started)
 * [Lobby and Kit Editor Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Lobby-and-Kit-Editor-Setup)
-* Arenas Setup
+* [Arenas Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Arenas-Setup)
 * Kits Setup
 
 ## Advanced
