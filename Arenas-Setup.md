@@ -66,4 +66,28 @@ Your arena is now ready to use! _**Again, remember to save your arena!**_
 
 ## Advanced: Cloning arena
 Before starting this section, make sure your arena locations and values are correct. After cloning, you are not allowed to edit those unless you delete all the cloned arenas!
-To be continued... 
+
+First of all, you need to open the Arena Clone Menu. The menu can be open by using command '/arena edit {ARENA NAME}' and click on the Arena Clone button.
+
+![image](https://user-images.githubusercontent.com/45838505/191629108-90e5b9b5-0349-4d8d-82a8-11099fe40b71.png)
+
+It should display a menu like this:
+
+![image](https://user-images.githubusercontent.com/45838505/191629166-0e948647-5187-426a-8d0c-1de47294b93f.png)
+
+Here you can find the original arena and all the cloned arenas. If you wish to clone the selected arena, click on the dirt button.
+
+![image](https://user-images.githubusercontent.com/45838505/191629241-ba92d36f-5497-45f1-bda0-6f6d87affb73.png)
+
+It will automatically find an empty space and paste the arena. Note that it might lag the server a little bit when cloning the arena. We strongly recommend to do this action when the server doesn't have other players. Otherwise it might affect player's gameplay experience.
+
+![image](https://user-images.githubusercontent.com/45838505/191629392-86305016-eb82-4bd0-8ef0-b9ba7c16b74f.png)
+
+If you see the above message, congratulations! You successfully cloned an arena. To check if the arena has pasted successfully, click on the red message, or open the Arena Clone menu, and select the arena which you just cloned.
+
+![image](https://user-images.githubusercontent.com/45838505/191629701-b7c9a121-8027-4bf4-b5c8-edfc1917a7ca.png)
+
+![image](https://user-images.githubusercontent.com/45838505/191629741-7c5830cd-aea9-4c11-b20f-1d98a05ca5e2.png)
+
+To remove an cloned arena, open the Arena Clone menu, and left click on the cloned arena you wish to remove. It will automatically delete the arena (including the blocks which is in the arena). _**Remember to use command '/arena save {ARENA NAME}' or '/arena saveall' to save your arena after the deletion!**_
+ 
