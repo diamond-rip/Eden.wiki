@@ -1,0 +1,6 @@
+## Download the plugin
+Unlike other practice plugin, Eden is a fully open source project which allows server owners to download our plugin for free. If you are interested to use Eden, head over to [releases](https://github.com/RealGoodestEnglish/Eden/releases) to download our latest version of plugin. Please note that if the version tag contains 'BETA', it means that the plugin is currently in a testing parse and requires more testing. So it might contain game breaking bugs. 
+
+_**We strongly recommend to backup everything before updating the plugin, and use our latest version if possible.**_ Use a version which doesn't have a 'BETA' version tag if you want your server to become more stable. It is not required! 😄 
+
+** _**Right now, since the plugin is just released. Every version will become "1.0-BETA" until the official stable version releases. Please use the latest version in the [releases](https://github.com/RealGoodestEnglish/Eden/releases) tab. Versions which are outdated are not going to receive any support and will have their tickets/issues closed without any reason.**_
