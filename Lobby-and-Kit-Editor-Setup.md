@@ -12,5 +12,5 @@ Kit Editor setup is mostly the same as lobby. To setup a Kit Editor location, st
 
 You will need to put 3 things in the Kit Editor room - A chest, an anvil, and a sign (Wall sign is also fine. You can also edit the sign's message!). Chest allows player to get more items into their inventory if the kit which the person is editing allows player to do. The anvil allows player to save, load, rename and delete their kit layout. Each player allows to save maximum 4 kit layouts per kit. The sign allows player to go back to the lobby spawn location.
 
-### An example of the Kit Editor will be:
+### Example of the Kit Editor room
 ![2022-09-21_12 31 19](https://user-images.githubusercontent.com/45838505/191560465-e4bfab76-0de9-4dfc-8996-d3847efce417.png)
