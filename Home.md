@@ -1,9 +1,9 @@
 Welcome and thanks for using Eden! This wiki guides you how to setup the plugin, and gives out information how the plugin works and how to correctly use them!
 
-Are you new to the plugin? Take a look into [Plugin Installation](https://github.com/RealGoodestEnglish/Eden/wiki/Plugin-Installation)!
+Are you new to the plugin? Take a look into [Getting Started](https://github.com/RealGoodestEnglish/Eden/wiki/Getting-Started)!
 
 ## Setup
-* Plugin Installation
+* [Getting Started](https://github.com/RealGoodestEnglish/Eden/wiki/Getting-Started)
 * Lobby and Kit Editor Setup
 * Arenas Setup
 * Kits Setup
