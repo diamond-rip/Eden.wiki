@@ -9,7 +9,6 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 * Kits Setup
 
 ## Advanced
-* Supported Spigot Fork
 * Knockback Configuration
 
 ## Other
