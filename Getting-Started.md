@@ -9,4 +9,5 @@ _**We strongly recommend to backup everything before updating the plugin, and us
 Although Eden supports normal Spigot, it is strongly recommend to use other supported Spigot forks. Spigot forks usually allows you to gain performance boost and allow developers to have more API usage. The list of supported Spigot forks are:
 * [PaperMC](https://papermc.io/)
 * [ImanitySpigot](https://imanity.dev/) - Strongly Recommend!
+
 We will start supporting more and more Spigot forks in the coming days.
