@@ -25,3 +25,11 @@ It looks complex right? Don't worry, I will explain them one by one 😊
 * Edit Kit Display Name - Edit the kit display name. Unlike kit ID, display name supports color codes. So you can do something like ``&b&lBow``.
 * Edit Kit Description - Edit the kit description. This also supports color codes. If you wish to separate the lines, use ``;`` between the lines.
 * Edit Kit Icon - Edit the kit icon. When you try to edit the icon, the format should be ``{material};{durability}``. For example, if I want to edit my "bow" kit's icon to a bow, the format will be "BOW;0". All materials can be found [here](https://helpch.at/docs/1.8/org/bukkit/Material.html).
+* Edit Kit Priority - Edit the kit priority. Kit priority is used to sort kit's order.
+* Edit Potion Effect - Edit the potion effect players receive when the match starts. When you try to edit potion effects, the format should be ``{effect name};{amplifier};{duration}``. For example, if I want to create a boxing kit and gives speed 2 to match players, the format should be "SPEED;1;999999". All Potion Effect can be found [here](https://helpch.at/docs/1.8.8/index.html?org/bukkit/potion/PotionEffectType.html). Note that the amplifier starts at 0, meaning if you want the effect level to be 1, then you should insert 0 as amplifier; if you want the effect level to be 2, then you should insert 1 as amplifier. The duration is counted in ticks. The calculation is 20 ticks = 1 second. So if you want the effect duration be 10 minutes, then the duration should be 1200. If you want to remove a potion effect, you can enter ``-{effect name}``.
+* Edit Kit Damage Cooldown - This will change the no damage ticks of the player after the player gets hit. Set this to 19 if you want to use normal combat, and set it to 3 if you want to create a combo kit.
+* Ranked Mode - This will toggle the ranked status of the current kit. If Enabled, the kit can be used in ranked mode.
+* Save Kit layout - This will copy your current inventory (including armor) and replace the kit default layout to your inventory.
+* Edit Extra Items - This will allow players to get extra items from the chest in the kit editor room. Usually this will be used in NoDebuff kit so player can get more instant health potions, speed potions and foods.
+
+### Kit Game Rules
