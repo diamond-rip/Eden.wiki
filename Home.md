@@ -12,5 +12,6 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 * [Knockback Configuration](https://github.com/RealGoodestEnglish/Eden/wiki/Knockback-Configuration)
 
 ## Other
+* [Configurations](https://github.com/RealGoodestEnglish/Eden/wiki/Configurations)
 * [Permissions](https://github.com/RealGoodestEnglish/Eden/wiki/Permissions)
 * [Commands](https://github.com/RealGoodestEnglish/Eden/wiki/Commands)
