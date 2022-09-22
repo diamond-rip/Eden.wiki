@@ -1,6 +1,8 @@
 ## Create an Empty Arena
 Arena Setup is simple as eating mango. Thanks to our Arena Editor Menu!
 
+_**IMPORTANT: Please use command '/arena save {ARENA NAME}' or '/arena saveall' to save the arena after you finish to edit your arena.**_
+
 First of all, you need to create an empty arena. You can use command '/arena create {ARENA NAME}' to create a empty arena. In this example, I will create a world called "Pokemon". If success, the chat will display:
 
 ![image](https://user-images.githubusercontent.com/45838505/191607361-6efcfd3f-5596-49b4-ab45-20d0f1afbadc.png)
