@@ -9,7 +9,7 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 * [Kits Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Kits-Setup)
 
 ## Advanced
-* Knockback Configuration
+* [Knockback Configuration](https://github.com/RealGoodestEnglish/Eden/wiki/Knockback-Configuration)
 
 ## Other
 * Permissions
