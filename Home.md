@@ -6,7 +6,7 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 * [Getting Started](https://github.com/RealGoodestEnglish/Eden/wiki/Getting-Started)
 * [Lobby and Kit Editor Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Lobby-and-Kit-Editor-Setup)
 * [Arenas Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Arenas-Setup)
-* Kits Setup
+* [Kits Setup](https://github.com/RealGoodestEnglish/Eden/wiki/Kits-Setup)
 
 ## Advanced
 * Knockback Configuration
@@ -14,4 +14,3 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 ## Other
 * Permissions
 * Commands
-***
