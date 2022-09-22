@@ -33,3 +33,29 @@ It looks complex right? Don't worry, I will explain them one by one 😊
 * Edit Extra Items - This will allow players to get extra items from the chest in the kit editor room. Usually this will be used in NoDebuff kit so player can get more instant health potions, speed potions and foods.
 
 ### Kit Game Rules
+* Receive Kit Loadout Book - Setting for players to receive kit loadout book in the beginning of a match, if disabled, player will automatically receive layout settings
+* Death on Water - Setting for death upon touching water
+* Boxing - Setting to disable damage and end after 100 hits
+* Bed - Setting for players to respawn before bed break
+* Goal - Setting for wins after enter into ender portal
+* Ranged Damage Only - Setting for this duel mode to only receive ranged damage
+* HypixelUHC - Setting for match to replace golden apple's regeneration to Regeneration III, and enable golden head
+* Spleef - Setting for match to to allow breaking snow and sand
+* Health Regeneration - Setting for match to allow auto regeneration
+* Show Health - Setting for match to show player's health
+* Hunger Bar Change - Setting for match for players to lose hunger bar
+* Point System - Setting for match to apply a point system
+* Point System (Ranked) - Setting for ranked match to apply a point system
+* Reset Arena After Get A Point - Settings for match to reset arena after player get a point (Usually used in BattleRush Gamemode)
+* Build - Setting for match to allow block placement/destruction
+* Start Freeze - Setting for match to freeze player movement on start
+* No Damage - Setting for match to disable damage
+* Instant Golden Apple - Setting for match to instant regeneration to full health with golden apple
+* Ender Pearl Cooldown - Setting for match to set a cooldown of 16 seconds on ender pearls
+* Clear Block - Setting for match to remove all blocks placed in the past 10 seconds
+* Item Drop On Death - Setting for players to drop items on death
+* No Fall Damage - Setting for disabling fall damage
+* Give Back Arrow - Settings for player who uses arrow will give back after 3.5 seconds
+* Respawn Time - Settings for the respawn timer (Only works if bed or goal is on)
+
+That's all! _**Remember to save your kit by using command '/kit save {KIT NAME}' or '/kit saveall'!**_
