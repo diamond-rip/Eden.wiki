@@ -5,6 +5,12 @@ _**We strongly recommend to backup everything before updating the plugin, and us
 
 ** _**Right now, since the plugin is just released. Every version will become "1.0-BETA" until the official stable version releases. Please use the latest version in the [releases](https://github.com/RealGoodestEnglish/Eden/releases) tab. Versions which are outdated are not going to receive any support and will have their tickets/issues closed without any reason.**_
 
+## Dependencies
+Eden requires extra plugins in order to work correctly. Please install the following plugins before continue:
+* [WorldEdit](https://dev.bukkit.org/projects/worldedit)
+* [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/) - If you have FastAsyncWorldEdit, WorldEdit will automatically download into your plugins file.
+* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+
 ## Supported Spigot Forks
 Although Eden supports normal Spigot, it is strongly recommend to use other supported Spigot forks. Spigot forks usually allows you to gain performance boost and allow developers to have more API usage. The list of supported Spigot forks are:
 * [PaperMC](https://papermc.io/)
