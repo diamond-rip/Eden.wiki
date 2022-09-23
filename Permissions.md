@@ -28,6 +28,7 @@ If you wish to give every settings permissions, use `eden.settings.*`
 * `eden.settings.allow-duel-request` - Allow player to toggle if they want to receive duel request or not
 * `eden.settings.allow-party-invite` - Allow player to toggle if they want to receive party invite or not
 * `eden.settings.spectator-visibility` - Allow player to toggle the visibility of spectators when spectating a match
+* `eden.settings.event-announcement` - Allow player to see every messages related to event
 * `eden.settings.ping-range` - Allow player to queue players which their ping is within the selected ping range 
 
 ## Party
