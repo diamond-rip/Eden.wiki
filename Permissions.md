@@ -13,6 +13,7 @@ If you wish to give every command permissions, use `eden.command.*`
 * `eden.command.arena` - /arena
 * `eden.command.event.create` - /event create
 * `eden.command.event.forcestart` - /event forcestart
+* `eden.command.event.cancel` - /event cancel
 * `eden.command.location` - /location
 * `eden.command.forceend` - /forceend
 * `eden.command.reloadleaderboard` - /reloadleaderboard
