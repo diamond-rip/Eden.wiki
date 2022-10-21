@@ -15,6 +15,7 @@
   * `/event status` - Display the current state of the event
 * `/joinevent` - Join an event
 * `/editkits` - Edit a kit layout. It will open a Kit Select menu
+* `/goldenhead {amount}` - Get a Golden Head
 * `/kit` - Kit command
   * `/kit list` - Same as '/kit'. It will open a Kit Management menu which let user to select a kit and edit the kit.
   * `/kit saveall` - Save all kits into database
