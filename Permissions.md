@@ -9,6 +9,7 @@ These represents all the admin commands
 If you wish to give every command permissions, use `eden.command.*`
 
 * `eden.command.eden` - /eden
+* `eden.command.goldenhead` - /goldenhead
 * `eden.command.kit` - /kit
 * `eden.command.arena` - /arena
 * `eden.command.event.create` - /event create
