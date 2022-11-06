@@ -57,5 +57,6 @@ It looks complex right? Don't worry, I will explain them one by one 😊
 * No Fall Damage - Setting for disabling fall damage
 * Give Back Arrow - Settings for player who uses arrow will give back after 3.5 seconds
 * Respawn Time - Settings for the respawn timer (Only works if bed or goal is on)
+* Maximum Points - Settings for the maximum points (Only works if point system is on)
 
 That's all! _**Remember to save your kit by using command '/kit save {KIT NAME}' or '/kit saveall'!**_
