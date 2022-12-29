@@ -37,7 +37,8 @@ It looks complex right? Don't worry, I will explain them one by one 😊
 * Death on Water - Setting for death upon touching water
 * Boxing - Setting to disable damage and end after 100 hits
 * Bed - Setting for players to respawn before bed break
-* Goal - Setting for wins after enter into ender portal
+* Break Goal - Setting for wins after breaking the bed
+* Portal Goal - Setting for wins after enter into ender portal
 * Ranged Damage Only - Setting for this duel mode to only receive ranged damage
 * HypixelUHC - Setting for match to replace golden apple's regeneration to Regeneration III, and enable golden head
 * Spleef - Setting for match to to allow breaking snow and sand
@@ -58,5 +59,6 @@ It looks complex right? Don't worry, I will explain them one by one 😊
 * Give Back Arrow - Settings for player who uses arrow will give back after 3.5 seconds
 * Respawn Time - Settings for the respawn timer (Only works if bed or goal is on)
 * Maximum Points - Settings for the maximum points (Only works if point system is on)
+* New Round Time - Settings for the new round countdown time (Only works if point system is on)
 
 That's all! _**Remember to save your kit by using command '/kit save {KIT NAME}' or '/kit saveall'!**_
