@@ -17,6 +17,6 @@ Although Eden supports normal Spigot, it is strongly recommend to use other supp
 * [ImanitySpigot](https://imanity.dev/) - Strongly Recommend!
 * [CarbonSpigot](https://polymart.org/resource/carbonspigot.1341)
 
-_**We will not support all spigot which developed by Scalebound because those spigot doesn't have a public API**_
+_**We will not support all spigot which developed by Scalebound because those spigot doesn't have a public API, and I don't own those spigot forks**_
 
 We will start supporting more and more Spigot forks in the coming days.
