@@ -16,6 +16,6 @@ Although Eden supports normal Spigot, it is strongly recommend to use other supp
 * [PaperMC](https://papermc.io/)
 * [ImanitySpigot](https://imanity.dev/) - Strongly Recommend!
 * [CarbonSpigot](https://polymart.org/resource/carbonspigot.1341)
-* [FoxSpigot]
+* FoxSpigot
 
 We will start supporting more and more Spigot forks in the coming days.
