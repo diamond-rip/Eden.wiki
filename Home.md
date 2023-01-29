@@ -15,4 +15,5 @@ Are you new to the plugin? Take a look into [Getting Started](https://github.com
 * [Configurations](https://github.com/RealGoodestEnglish/Eden/wiki/Configurations)
 * [Permissions](https://github.com/RealGoodestEnglish/Eden/wiki/Permissions)
 * [Commands](https://github.com/RealGoodestEnglish/Eden/wiki/Commands)
+* [Placeholders](https://github.com/RealGoodestEnglish/Eden/wiki/Placeholders)
 * [FAQ](https://github.com/RealGoodestEnglish/Eden/wiki/FAQ)
