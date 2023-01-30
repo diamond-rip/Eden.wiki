@@ -23,12 +23,85 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-team<team number>-logo}`
 * `{match-team<team number>-bed-status}`
 * `{match-team<team number>-points}`
-* ``
-* ``
-* ``
-* ``
-* ``
-* ``
-* ``
-* ``
-* ``
+* `{match-solo-opponent}`
+* `{match-solo-winner}`
+* `{match-solo-boxing-difference}`
+* `{match-solo-boxing-difference-without-bracket}`
+* `{match-solo-boxing-difference-without-color}`
+* `{match-solo-boxing-self-hit}`
+* `{match-solo-boxing-opponent-hit}`
+* `{match-solo-boxing-combo}`
+* `{match-solo-self-ping}`
+* `{match-solo-opponent-ping}`
+* `{match-team-self-alive}`
+* `{match-team-self-size}`
+* `{match-team-opponent-alive}`
+* `{match-team-opponent-size}`
+* `{match-team-winner}`
+* `{match-team-boxing-difference}`
+* `{match-team-boxing-difference-without-bracket}`
+* `{match-team-boxing-difference-without-color}`
+* `{match-team-boxing-self-hit}`
+* `{match-team-boxing-opponent-hit}`
+* `{match-team-boxing-combo}`
+* `{match-ffa-alive}`
+* `{match-ffa-player-size}`
+* `{match-ffa-winner}`
+* `{spectate-kit}`
+* `{spectate-duration}`
+* `{spectate-build-limit}`
+* `{spectate-build-limit-difference}`
+* `{spectate-team<team number>-logo}`
+* `{spectate-team<team number>-bed-status}`
+* `{spectate-team<team number>-points}`
+* `{spectate-solo-player1}`
+* `{spectate-solo-player2}`
+* `{spectate-solo-winner}`
+* `{spectate-solo-boxing-player1-hit}`
+* `{spectate-solo-boxing-player2-hit}`
+* `{spectate-solo-boxing-player1-combo}`
+* `{spectate-solo-boxing-player2-combo}`
+* `{spectate-solo-player1-ping}`
+* `{spectate-solo-player2-ping}`
+* `{spectate-team1-leader}`
+* `{spectate-team2-leader}`
+* `{spectate-team1-alive}`
+* `{spectate-team2-alive}`
+* `{spectate-team1-size}`
+* `{spectate-team2-size}`
+* `{spectate-team-winner}`
+* `{spectate-team1-boxing-hit}`
+* `{spectate-team2-boxing-hit}`
+* `{spectate-team1-boxing-combo}`
+* `{spectate-team2-boxing-combo}`
+* `{spectate-ffa-alive}`
+* `{spectate-ffa-player-size}`
+* `{spectate-ffa-winner}`
+* `{online-players}`
+* `{queue-players}`
+* `{match-players}`
+
+## PlaceholderAPI's placeholder
+PlaceholderAPI's placeholder are placeholders which handles by PlaceholderAPI plugin. Which means these placeholder can be access by any plugins which supports PlaceholderAPI. Note that language.yml supports PlaceholderAPI too. You can use external placeholders in language.yml. Here's the placeholders:
+* `%eden_ranked_win%`
+* `%eden_ranked_loss%`
+* `%eden_unranked_win%`
+* `%eden_unranked_loss%`
+* `%eden_overall_win%`
+* `%eden_overall_loss%`
+* `%eden_queue_unranked_<kit name>%` - Return the unranked queue size of kit <kit name>
+* `%eden_queue_ranked_<kit_name>%` - Return the ranked queue size of kit <kit name>
+* `%eden_match_unranked_<kit name>%` - Return the unranked match size of kit <kit name>
+* `%eden_match_ranked_<kit name>%` - Return the ranked match size of kit <kit name>
+* `%eden_best_winstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_best_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_elo_player_<kit name>_<position>%` - Return the player's name of elo leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_elo_elo_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
+* `%eden_%`
