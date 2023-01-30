@@ -17,5 +17,6 @@ Although Eden supports normal Spigot, it is strongly recommend to use other supp
 * [ImanitySpigot](https://imanity.dev/) - Strongly Recommend!
 * [CarbonSpigot](https://polymart.org/resource/carbonspigot.1341)
 * FoxSpigot
+* [WindSpigot](https://builtbybit.com/resources/windspigot-1-8-8-free-multi-threading-many-optimizations-thread-affinity-custom-kb.22870/)
 
 We will start supporting more and more Spigot forks in the coming days.
