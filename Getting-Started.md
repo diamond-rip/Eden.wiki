@@ -8,7 +8,7 @@ _**We strongly recommend to backup everything before updating the plugin, and us
 ## Dependencies
 Eden requires extra plugins in order to work correctly. Please install the following plugins before continue:
 * [WorldEdit](https://dev.bukkit.org/projects/worldedit)
-* [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/) - If you have FastAsyncWorldEdit, WorldEdit will automatically download into your plugins file.
+* [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/)
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 
 ## Supported Spigot Forks
