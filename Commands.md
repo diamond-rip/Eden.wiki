@@ -28,6 +28,7 @@
 * `/spectate` - Spectate command. Open a menu which displays all the matches.
   * `/spectate {player's name}` - Spectate a specific player's match
 * `/location {type}` - Set the location. Current available type are: `Spawn`, `Editor`
+* `/toggleitemflag {ItemFlag}` - To toggle the holding item's itemflag. For example, '/toggleitemflag HIDE_POTION_EFFECTS' hides all the potion effects from your hand. See all the ItemFlag in [here](https://helpch.at/docs/1.11/index.html?org/bukkit/inventory/meta/ItemMeta.html)
 * `/eden` - Display the plugin's credit
   * `/eden reload` - Reload all files. Note that some of them cannot be reloaded and it is strongly recommend to restart the server instead.
   * `/eden debug` - Developer debug option.
