@@ -25,9 +25,10 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-team<team number>-points}`
 * `{match-solo-opponent}`
 * `{match-solo-winner}`
+* `{match-solo-boxing-difference-text}`
 * `{match-solo-boxing-difference}`
-* `{match-solo-boxing-difference-without-bracket}`
-* `{match-solo-boxing-difference-without-color}`
+* `{match-solo-boxing-difference-symbol}`
+* `{match-solo-boxing-difference-color}`
 * `{match-solo-boxing-self-hit}`
 * `{match-solo-boxing-opponent-hit}`
 * `{match-solo-boxing-combo}`
@@ -38,9 +39,10 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-team-opponent-alive}`
 * `{match-team-opponent-size}`
 * `{match-team-winner}`
+* `{match-team-boxing-difference-text}`
 * `{match-team-boxing-difference}`
-* `{match-team-boxing-difference-without-bracket}`
-* `{match-team-boxing-difference-without-color}`
+* `{match-team-boxing-difference-symbol}`
+* `{match-team-boxing-difference-color}`
 * `{match-team-boxing-self-hit}`
 * `{match-team-boxing-opponent-hit}`
 * `{match-team-boxing-combo}`
