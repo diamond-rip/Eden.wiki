@@ -49,6 +49,18 @@
   * `/party size <party size>` - Set the party's maximum size
   * `/party announce` - Make an announcement to public. Encourage online players to join your party
 * `/settings` - Open a personal settings menu
+  * `/afternoon` - Change your client time to afternoon
+  * `/day` - Change your client time to day
+  * `/midnight` - Change your client time to midnight
+  * `/night` - Change your client time to night
+  * `/pingrange {unlimited/300/200/150/100/50}` - Change the ping range in settings
+  * `/togglearenaselection` - Toggle arena selection
+  * `/toggleduelrequest` - Toggle duel request
+  * `/toggleeventannouncement` - Toggle event announcement
+  * `/togglematchscoreboard` - Toggle match scoreboard
+  * `/togglepartyinvite` - Toggle party invite
+  * `/togglespectatorjoinleavemessage` - Toggle spectator join/leave message
+  * `/togglespectatorvisibility` - Toggle spectator visibility
 * `/stats` - View your own statistics
   * `/stats {player's name}` - View other's statistics
 * `/queue` - Queue Command
