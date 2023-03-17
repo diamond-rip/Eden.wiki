@@ -96,8 +96,18 @@ PlaceholderAPI's placeholder are placeholders which handles by PlaceholderAPI pl
 * `%eden_player_unranked_loss%`
 * `%eden_player_overall_win%`
 * `%eden_player_overall_loss%`
-* `%eden_leaderboard_best_winstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_leaderboard_best_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_player_total_elo%` - Return the total elo of the player
+* `%eden_player_global_elo%` - Return the average elo of the player (total elo / kits amount which is enabled and has ranked mode)
+* `%eden_player_elo_<kit name>%`
+* `%eden_player_peakElo_<kit name>%`
+* `%eden_player_unrankedWon_<kit name>%`
+* `%eden_player_unrankedLost_<kit name>%`
+* `%eden_player_rankedWon_<kit name>%`
+* `%eden_player_rankedLost_<kit name>%`
+* `%eden_player_bestWinstreak_<kit name>%`
+* `%eden_player_winstreak_<kit name>%`
+* `%eden_leaderboard_bestWinstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_bestWinstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
 * `%eden_leaderboard_elo_player_<kit name>_<position>%` - Return the player's name of elo leaderboard with <kit name> and <position> (limit to top 10)
 * `%eden_leaderboard_elo_elo_<kit name>_<position>%` - Return the elo of elo leaderboard with <kit name> and <position> (limit to top 10)
 * `%eden_leaderboard_wins_player_<kit name>_<position>%` - Return the player's name of wins leaderboard with <kit name> and <position> (limit to top 10)
