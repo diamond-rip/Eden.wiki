@@ -27,6 +27,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-solo-winner}`
 * `{match-solo-boxing-difference-text}`
 * `{match-solo-boxing-difference}`
+* `{match-solo-boxing-difference-number}`
 * `{match-solo-boxing-difference-symbol}`
 * `{match-solo-boxing-difference-color}`
 * `{match-solo-boxing-self-hit}`
