@@ -86,16 +86,16 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 
 ## PlaceholderAPI's placeholder
 PlaceholderAPI's placeholder are placeholders which handles by PlaceholderAPI plugin. Which means these placeholder can be access by any plugins which supports PlaceholderAPI. Note that language.yml supports PlaceholderAPI too. You can use external placeholders in language.yml. Here's the placeholders:
-* `%eden_ranked_win%`
-* `%eden_ranked_loss%`
-* `%eden_unranked_win%`
-* `%eden_unranked_loss%`
-* `%eden_overall_win%`
-* `%eden_overall_loss%`
 * `%eden_queue_unranked_<kit name>%` - Return the unranked queue size of kit <kit name>
 * `%eden_queue_ranked_<kit_name>%` - Return the ranked queue size of kit <kit name>
 * `%eden_match_unranked_<kit name>%` - Return the unranked match size of kit <kit name>
 * `%eden_match_ranked_<kit name>%` - Return the ranked match size of kit <kit name>
+* `%eden_player_ranked_win%`
+* `%eden_player_ranked_loss%`
+* `%eden_player_unranked_win%`
+* `%eden_player_unranked_loss%`
+* `%eden_player_overall_win%`
+* `%eden_player_overall_loss%`
 * `%eden_leaderboard_best_winstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
 * `%eden_leaderboard_best_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
 * `%eden_leaderboard_elo_player_<kit name>_<position>%` - Return the player's name of elo leaderboard with <kit name> and <position> (limit to top 10)
