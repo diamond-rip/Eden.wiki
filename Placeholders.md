@@ -96,14 +96,14 @@ PlaceholderAPI's placeholder are placeholders which handles by PlaceholderAPI pl
 * `%eden_queue_ranked_<kit_name>%` - Return the ranked queue size of kit <kit name>
 * `%eden_match_unranked_<kit name>%` - Return the unranked match size of kit <kit name>
 * `%eden_match_ranked_<kit name>%` - Return the ranked match size of kit <kit name>
-* `%eden_best_winstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_best_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_elo_player_<kit name>_<position>%` - Return the player's name of elo leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_elo_elo_<kit name>_<position>%` - Return the elo of elo leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_wins_player_<kit name>_<position>%` - Return the player's name of wins leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_wins_win_<kit name>_<position>%` - Return the amount of wins of wins leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_winstreak_player_<kit name>_<position>%` - Return the player's name of winstreak leaderboard with <kit name> and <position> (limit to top 10)
-* `%eden_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_best_winstreak_player_<kit name>_<position>%` - Return the player's name of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_best_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of best winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_elo_player_<kit name>_<position>%` - Return the player's name of elo leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_elo_elo_<kit name>_<position>%` - Return the elo of elo leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_wins_player_<kit name>_<position>%` - Return the player's name of wins leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_wins_win_<kit name>_<position>%` - Return the amount of wins of wins leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_winstreak_player_<kit name>_<position>%` - Return the player's name of winstreak leaderboard with <kit name> and <position> (limit to top 10)
+* `%eden_leaderboard_winstreak_winstreak_<kit name>_<position>%` - Return the amount of winstreak of winstreak leaderboard with <kit name> and <position> (limit to top 10)
 
 ## Message placeholder
 Message placeholder works differently. It cannot be accessed anywhere, and it has no fixed definition because the same placeholder can represent different things. The placeholder will look like `{0}`, `{1}`, `{2}`, etc. If you want to lookup for a specific meaning of messaged placeholder. You can ask in github discussions.
