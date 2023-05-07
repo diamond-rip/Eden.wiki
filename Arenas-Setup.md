@@ -41,7 +41,7 @@ After setting up the Minimum-Location, do the same thing with Maximum-Location t
 So now you have already setup all the locations. There's also some settings you might want to set before enable the arena.
 
 ### Y-Limit
-Y-Limit means what is the Y-Level player can go below. Player who is under this Y-Level will receive 99999 damage(Instant Death). This settings is very useful for Kit-Specific Arena like BattleRush, Bridge, etc.
+Y-Limit means what is the Y-Level player cannot go below. Player who is under this Y-Level will receive 99999 damage(Instant Death). This settings is very useful for Kit-Specific Arena like BattleRush, Bridge, etc.
 
 ![image](https://user-images.githubusercontent.com/45838505/191614698-96c1a180-ed9a-4646-8dd2-2ff08ef138c7.png)
 
