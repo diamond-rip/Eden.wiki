@@ -21,7 +21,8 @@
   * `/kit saveall` - Save all kits into database
   * `/kit create {KIT ID}` - Create a kit with specific ID
   * `/kit delete {KIT ID}` - Delete a kit with specific ID
-  * `/kit save {KIT ID}` - Save the selected kit into database
+  * `/kit save {KIT ID}` - Save the selected kit into kit.yml
+  * `/kit clone {KIT ID} {NEW KIT ID}` - Set the selected kit game rules to the new selected kit
 * `/reloadleaderboard` - Force reload the leaderboard
 * `/forceend {player's name}` - Force end the selected player's match
 * `/leavespectate` - Leave the current spectating match
