@@ -49,6 +49,7 @@
   * `/party close` - Set party status to Invite-Only
   * `/party size <party size>` - Set the party's maximum size
   * `/party announce` - Make an announcement to public. Encourage online players to join your party
+* `/giveup` - Instantly kill yourself and teleport back to lobby (Alias: `/leave` and `/l`)
 * `/settings` - Open a personal settings menu
   * `/afternoon` - Change your client time to afternoon
   * `/day` - Change your client time to day
