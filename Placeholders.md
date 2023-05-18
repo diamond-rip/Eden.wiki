@@ -25,6 +25,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-team<team number>-points}`
 * `{match-solo-opponent}`
 * `{match-solo-winner}`
+* `{match-solo-loser}`
 * `{match-solo-boxing-difference-text}`
 * `{match-solo-boxing-difference}`
 * `{match-solo-boxing-difference-number}`
@@ -40,6 +41,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-team-opponent-alive}`
 * `{match-team-opponent-size}`
 * `{match-team-winner}`
+* `{match-team-loser}`
 * `{match-team-boxing-difference-text}`
 * `{match-team-boxing-difference}`
 * `{match-team-boxing-difference-symbol}`
@@ -50,6 +52,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{match-ffa-alive}`
 * `{match-ffa-player-size}`
 * `{match-ffa-winner}`
+* `{match-ffa-loser}`
 * `{spectate-kit}`
 * `{spectate-duration}`
 * `{spectate-build-limit}`
@@ -60,6 +63,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{spectate-solo-player1}`
 * `{spectate-solo-player2}`
 * `{spectate-solo-winner}`
+* `{spectate-solo-loser}`
 * `{spectate-solo-boxing-player1-hit}`
 * `{spectate-solo-boxing-player2-hit}`
 * `{spectate-solo-boxing-player1-combo}`
@@ -73,6 +77,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{spectate-team1-size}`
 * `{spectate-team2-size}`
 * `{spectate-team-winner}`
+* `{spectate-team-loser}`
 * `{spectate-team1-boxing-hit}`
 * `{spectate-team2-boxing-hit}`
 * `{spectate-team1-boxing-combo}`
@@ -80,6 +85,7 @@ As the name said, scoreboard placeholders are placeholder which are for scoreboa
 * `{spectate-ffa-alive}`
 * `{spectate-ffa-player-size}`
 * `{spectate-ffa-winner}`
+* `{spectate-ffa-loser}`
 * `{online-players}`
 * `{queue-players}`
 * `{match-players}`
