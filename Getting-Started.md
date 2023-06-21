@@ -15,8 +15,10 @@ Eden requires extra plugins in order to work correctly. Please install the follo
 Although Eden supports normal Spigot, it is strongly recommend to use other supported Spigot forks. Spigot forks usually allows you to gain performance boost and allow developers to have more API usage. The list of supported Spigot forks are:
 * [PaperMC](https://papermc.io/)
 * [ImanitySpigot](https://imanity.dev/) - Strongly Recommend!
-* [CarbonSpigot](https://polymart.org/resource/carbonspigot.1341)
+* [CarbonSpigot](https://polymart.org/resource/carbonspigot.1341) - Strongly Recommend!
 * FoxSpigot
 * [WindSpigot](https://builtbybit.com/resources/windspigot-1-8-8-free-multi-threading-many-optimizations-thread-affinity-custom-kb.22870/)
 
 We will start supporting more and more Spigot forks in the coming days.
+
+Note that spigot forks marked as 'Strongly Recommend!' means I have more control into this spigot because of I own those spigot forks. Other spigot forks are not officially supported. 
