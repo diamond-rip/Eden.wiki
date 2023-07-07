@@ -96,6 +96,8 @@ PlaceholderAPI's placeholder are placeholders which handles by PlaceholderAPI pl
 * `%eden_queue_ranked_<kit_name>%` - Return the ranked queue size of kit <kit name>
 * `%eden_match_unranked_<kit name>%` - Return the unranked match size of kit <kit name>
 * `%eden_match_ranked_<kit name>%` - Return the ranked match size of kit <kit name>
+* `%eden_kit_status_<kit name>%` - Return if the kit is enabled or not
+* `%eden_party_privacy%` - Return the privacy if the current party. Will return nothing if the player has no party.
 * `%eden_player_ranked_win%`
 * `%eden_player_ranked_loss%`
 * `%eden_player_unranked_win%`
