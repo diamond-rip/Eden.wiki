@@ -1,4 +1,4 @@
-## Placeholders
+# Placeholders
 There's three types of placeholders in Eden: Scoreboard placeholder, PlaceholderAPI's placeholder and message placeholder. Here's how they works:
 
 ## Scoreboard placeholder
